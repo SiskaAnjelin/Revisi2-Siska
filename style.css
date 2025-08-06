@@ -1,0 +1,61 @@
+/* CSS Eksternal */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    background-image: url('background.jpg'); /* Pastikan path ini benar */
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; /* Menambahkan ini untuk mencegah pengulangan gambar */
+}
+
+
+header {
+    padding: 20px 0;
+    text-align: center;
+    color: rgb(8, 10, 40);
+}
+
+.container {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.img {
+    width: 150px; 
+    height: 150px; 
+    object-fit: contain; 
+    border-radius: 50%; 
+    border: 3px solid white; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    display: block; /* Menambahkan ini untuk memastikan gambar berada di tengah */
+    margin: 0 auto; /* Menambahkan ini untuk memusatkan gambar */
+}
+
+#profile {
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    text-align: center; /* Menambahkan ini untuk memusatkan teks di dalam main */
+}
+
+footer {
+    text-align: center; /* Menambahkan ini untuk memusatkan teks di dalam footer */
+    padding: 20px 0; /* Menambahkan padding untuk footer */
+}
+
+.bio p {
+    margin: 5px 0; /* Menambahkan margin untuk paragraf dalam bio */
+    line-height: 5.0; /* Menambahkan jarak antar baris */
+}
+
+h1 {
+    margin: 0; 
+    font-weight: 300;
+}
